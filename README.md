@@ -1,6 +1,6 @@
 # 健康实践课程作业
 
-本仓库按课次整理 lesson_2 至 lesson_10 的课程重点、已填写工作单或报告，以及配套数据、PPT 和代码。课次以文件夹编号为准。
+本仓库按课次整理 lesson_2 至 lesson_11 的课程重点、已填写工作单或报告，以及配套数据、PPT 和代码。课次以文件夹编号为准。
 
 ## 课程导航
 
@@ -15,12 +15,15 @@
 | [lesson_8：SVM](lesson_8/) | [课堂重点](lesson_8/results/%E8%AF%BE%E5%A0%82%E9%87%8D%E7%82%B9.md) | [SVM 课堂实践报告](lesson_8/results/svm-report/SVM_%E8%AF%BE%E5%A0%82%E5%AE%9E%E8%B7%B5%E5%AE%8C%E6%95%B4%E6%8A%A5%E5%91%8A.docx) |
 | [lesson_9：集成学习](lesson_9/) | [课堂重点](lesson_9/results/%E8%AF%BE%E5%A0%82%E9%87%8D%E7%82%B9.md) | [集成学习课堂实践报告](lesson_9/results/ensemble-report/%E9%9B%86%E6%88%90%E5%AD%A6%E4%B9%A0_%E8%AF%BE%E5%A0%82%E5%AE%9E%E8%B7%B5%E5%AE%8C%E6%95%B4%E6%8A%A5%E5%91%8A.docx) |
 | [lesson_10：Git 与 GitHub](lesson_10/) | [课堂重点](lesson_10/results/%E8%AF%BE%E5%A0%82%E9%87%8D%E7%82%B9.md) | [仓库管理实践记录](lesson_10/results/%E4%BB%93%E5%BA%93%E5%AE%9E%E8%B7%B5%E8%AE%B0%E5%BD%95.md) |
+| [lesson_11：欠拟合与过拟合](lesson_11/) | [课堂重点](lesson_11/results/%E8%AF%BE%E5%A0%82%E9%87%8D%E7%82%B9.md) | [课堂实践报告](lesson_11/results/%E6%AC%A0%E6%8B%9F%E5%90%88%E4%B8%8E%E8%BF%87%E6%8B%9F%E5%90%88_%E8%AF%BE%E5%A0%82%E5%AE%9E%E8%B7%B5%E6%8A%A5%E5%91%8A_%E5%8F%AF%E7%BC%96%E8%BE%91%E7%89%88.docx) |
 
 各课 README 标明 PDF 位置与具体材料状态。第 4 课目前是汇报与方法整理，第 5 课已有任务 3、4 完成稿。
 
 ## AI 学习过程记录
 
 [AI 学习对话总结](AI%E5%AD%A6%E4%B9%A0%E5%AF%B9%E8%AF%9D%E6%80%BB%E7%BB%93.md)：选取第 4、6、7、8 课的真实概念问答，保留提问、时间、答复节选与学习逻辑。
+
+第 11 课另附[AI 学习对话摘录](lesson_11/results/AI%E5%AD%A6%E4%B9%A0%E5%AF%B9%E8%AF%9D%E6%91%98%E5%BD%95.md)，围绕 fit、Pipeline、信息泄露、患者划分与 AUC，保留实际追问并整理解释和学习进展。
 
 ## 目录约定
 
@@ -43,7 +46,8 @@ health-practice-homework/
 ├── lesson_7/
 ├── lesson_8/
 ├── lesson_9/
-└── lesson_10/
+├── lesson_10/
+└── lesson_11/
 ```
 
 其他课也以 results/ 作为成果入口；数据、代码和参考资料目录按各课实际内容保留。data/、assets/ 与 Notebook 之间的运行关系优先保持完整。

@@ -1,0 +1,32 @@
+{
+  "changed_condition": "E4 K_SELECT: 20 -> 5 and 50; all other conditions fixed",
+  "prediction": "Global selection remains optimistic at both k values; fold-wise selection stays near chance across repeated random labels. The size of the leakage effect may change with k; no monotonic trend is assumed.",
+  "seeds": [
+    1111,
+    1112,
+    1113,
+    1114,
+    1115,
+    1116,
+    1117,
+    1118,
+    1119,
+    1120,
+    1121,
+    1122,
+    1123,
+    1124,
+    1125,
+    1126,
+    1127,
+    1128,
+    1129,
+    1130
+  ],
+  "folds": 5,
+  "baseline_k": 20,
+  "added_k": [
+    5,
+    50
+  ]
+}

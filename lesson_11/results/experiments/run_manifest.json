@@ -1,0 +1,14 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.5.5",
+  "pandas": "3.0.1",
+  "sklearn": "1.8.0",
+  "seed": 1111,
+  "thread_limit": 1,
+  "source_script_sha256": "6834377485811e9d86468e904c6d55434d1fb5b2efbcc6d46a0ba3703edaf984",
+  "data_sha256": {
+    "null-omics.csv": "79c36383f8006408b4c7822fcc5c97c932436d136e85975789b3802e74dd4462",
+    "repeated-patients.csv": "b3057a6c491c4b8266be326966637e747de23a6d4fe0b3b5c8993ee9e05dfbcc",
+    "wdbc.csv": "db5fe6fc4a549d779340f8ac8990598077d9520405b6560fef89498d74196033"
+  }
+}
