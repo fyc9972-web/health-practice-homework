@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "word_pages": 8,
+  "pdf_pages": 8,
+  "editable_tables": 9,
+  "editable_flow_diagrams": 2,
+  "editable_equations": 4,
+  "embedded_result_figures": 3,
+  "docx_sha256": "4c0de280e6bcd4134f868ff09cdc410dca395b0f397f8b1c631d84f78a3944c2",
+  "source_results": "results/tables/E1-*.csv,E2-*.csv,E3-*.csv",
+  "checks": [
+    "DOCX包结构完整",
+    "实际Word分页8页，Q4完整在第7页",
+    "PDF逐页无溢出、未缩放、无缺失字替代符",
+    "9张数据表、2个原生流程、4个原生公式与3幅结果图完整"
+  ]
+}

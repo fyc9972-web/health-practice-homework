@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "data_shape": [
+    569,
+    30
+  ],
+  "malignant": 212,
+  "missing_values": 0,
+  "duplicate_sample_ids": 0,
+  "duplicate_feature_rows": 0,
+  "checks": [
+    "样本与特征数量、标签方向、缺失值",
+    "样本ID唯一，ID/结局/旧划分不进入特征",
+    "训练/验证/测试集合互斥，开发集组成正确",
+    "从保存的固定模型预测独立核算混淆矩阵与指标",
+    "候选数与折数完整，区间顺序有效",
+    "校准各模型分箱合计455例、170例恶性"
+  ],
+  "interpretation": "未在数据中发现患者ID或中心字段，不能验证患者重复采样或外部迁移。",
+  "package_versions": {
+    "python": "3.12.6",
+    "numpy": "2.5.4",
+    "pandas": "2.3.3",
+    "matplotlib": "3.11.2"
+  }
+}

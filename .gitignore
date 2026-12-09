@@ -40,3 +40,7 @@ desktop.ini
 # 课程整理的本地归档与操作工具
 /.local_archive/
 .course-organizer/
+
+# Local dependencies and cache
+.deps/
+.mplconfig/

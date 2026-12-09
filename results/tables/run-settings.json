@@ -1,0 +1,39 @@
+{
+  "experiment": "all",
+  "seed": 42,
+  "threshold": 0.5,
+  "c_grid": [
+    0.01,
+    0.1,
+    1.0,
+    10.0
+  ],
+  "path_c": [
+    0.001,
+    0.003,
+    0.01,
+    0.03,
+    0.1,
+    0.3,
+    1.0,
+    3.0,
+    10.0,
+    100.0
+  ],
+  "calibration_c": {
+    "Nearly unregularized": 1000000.0,
+    "L2 C=1": 1.0,
+    "L2 C=0.01": 0.01
+  },
+  "n_bootstrap": 2000,
+  "python": "3.12.6",
+  "sklearn": "1.8.0",
+  "numpy": "2.5.4",
+  "data": "E:\\健康实践\\lesson_12\\data\\wdbc.csv",
+  "data_sha256": "db5fe6fc4a549d779340f8ac8990598077d9520405b6560fef89498d74196033",
+  "output": "E:\\健康实践\\lesson_12\\results\\tables",
+  "finished_utc": "2026-12-02T08:22:01.746714+00:00",
+  "command": [
+    "scripts/run_experiments.py"
+  ]
+}
