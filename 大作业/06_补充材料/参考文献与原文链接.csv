@@ -1,0 +1,25 @@
+﻿编号,论文参考文献,原文链接
+1,"Rossjohn J, Gras S, Miles JJ, et al. T cell antigen receptor recognition of antigen-presenting molecules. Annu Rev Immunol. 2015, 33: 169-200.",https://doi.org/10.1146/annurev-immunol-032414-112334
+2,"Garboczi DN, Ghosh P, Utz U, et al. Structure of the complex between human T-cell receptor, viral peptide and HLA-A2. Nature. 1996, 384: 134-141.",https://doi.org/10.1038/384134a0
+3,"Rudolph MG, Stanfield RL, Wilson IA. How TCRs bind MHCs, peptides, and coreceptors. Annu Rev Immunol. 2006, 24: 419-466.",https://doi.org/10.1146/annurev.immunol.23.021704.115658
+4,"Demaël UM, Rirkkrai T, Okus FZ, et al. Exploiting TCR Repertoire Analysis to Select Therapeutic TCRs for Cancer Immunotherapy. Cells. 2025, 14: 1223.",https://doi.org/10.3390/cells14151223
+5,"Croce G, Bobisse S, Moreno DL, et al. Deep learning predictions of TCR-epitope interactions reveal epitope-specific chains in dual alpha T cells. Nat Commun. 2024, 15: 3211.",https://doi.org/10.1038/s41467-024-47461-8
+6,"Montemurro A, Schuster V, Povlsen HR, et al. NetTCR-2.0 enables accurate prediction of TCR-peptide binding by using paired TCRα and β sequence data. Commun Biol. 2021, 4: 1060.",https://doi.org/10.1038/s42003-021-02610-3
+7,"Madi A, Poran A, Shifrut E, et al. T cell receptor repertoires of mice and humans are clustered in similarity networks around conserved public CDR3 sequences. Elife. 2017, 6: e22057.",https://doi.org/10.7554/elife.22057
+8,"Chen X, Chen X, Poncette L, et al. Human TCR-MHC coevolution after divergence from mice includes increased nontemplate-encoded CDR3 diversity. J Exp Med. 2017, 214: 3417-3433.",https://doi.org/10.1084/jem.20161784
+9,"Glanville J, Huang H, Nau A, et al. Identifying specificity groups in the T cell receptor repertoire. Nature. 2017, 547: 94-98.",https://doi.org/10.1038/nature22976
+10,"Nagano Y, Pyo AGT, Milighetti M, et al. Contrastive learning of T cell receptor representations. Cell Syst. 2025, 16: 101165.",https://doi.org/10.1016/j.cels.2024.12.006
+11,"Drost F, Chernysheva A, Albahah M, et al. Benchmarking of T cell receptor-epitope predictors with ePytope-TCR. Cell Genom. 2025, 5: 100946.",https://doi.org/10.1016/j.xgen.2025.100946
+12,"Shugay M, Bagaev DV, Zvyagin IV, et al. VDJdb: a curated database of T-cell receptor sequences with known antigen specificity. Nucleic Acids Res. 2018, 46: D419-D427.",https://doi.org/10.1093/nar/gkx760
+13,"Bagaev DV, Vroomans RMA, Samir J, et al. VDJdb in 2019: database extension, new analysis infrastructure and a T-cell receptor motif compendium. Nucleic Acids Res. 2020, 48: D1057-D1062.",https://doi.org/10.1093/nar/gkz874
+14,"Goncharov M, Bagaev D, Shcherbinin D, et al. VDJdb in the pandemic era: a compendium of T cell receptors specific for SARS-CoV-2. Nat Methods. 2022, 19: 1017-1019.",https://doi.org/10.1038/s41592-022-01578-0
+15,"Lin Z, Akin H, Rao R, et al. Evolutionary-scale prediction of atomic-level protein structure with a language model. Science. 2023, 379: 1123-1130.",https://doi.org/10.1126/science.ade2574
+16,"Jolliffe IT, Cadima J. Principal component analysis: a review and recent developments. Philos Trans A Math Phys Eng Sci. 2016, 374: 20150202.",https://doi.org/10.1098/rsta.2015.0202
+17,"Benjamini Y, Hochberg Y. Controlling the false discovery rate: a practical and powerful approach to multiple testing. J R Stat Soc B. 1995, 57: 289-300.",https://doi.org/10.1111/j.2517-6161.1995.tb02031.x
+18,"Pedregosa F, Varoquaux G, Gramfort A, et al. Scikit-learn: Machine Learning in Python. J Mach Learn Res. 2011, 12: 2825-2830.",https://www.jmlr.org/papers/v12/pedregosa11a.html
+19,"Breiman L. Random forests. Mach Learn. 2001, 45: 5-32.",https://doi.org/10.1023/A:1010933404324
+20,"Varma S, Simon R. Bias in error estimation when using cross-validation for model selection. BMC Bioinformatics. 2006, 7: 91.",https://doi.org/10.1186/1471-2105-7-91
+21,"Efron B. Bootstrap methods: Another look at the jackknife. Ann Stat. 1979, 7: 1-26.",https://doi.org/10.1214/aos/1176344552
+22,"Srivastava N, Vomund AN, Yu R, et al. A microenvironment-driven HLA-II-associated insulin neoantigen elicits persistent memory T cell activation in diabetes. Nat Immunol. 2026, 27: 82-97.",https://doi.org/10.1038/s41590-025-02343-z
+23,"Lu J, Van Laethem F, Bhattacharya A, et al. Molecular constraints on CDR3 for thymic selection of MHC-restricted TCRs from a random pre-selection repertoire. Nat Commun. 2019, 10: 1019.",https://doi.org/10.1038/s41467-019-08906-7
+24,"Khosravi-Maharlooei M, Khosravi-Maharlooei M, Obradovic A, et al. Crossreactive public TCR sequences undergo positive selection in the human thymic repertoire. J Clin Invest. 2019, 129: 2446-2462.",https://doi.org/10.1172/jci124358

@@ -1,0 +1,9 @@
+﻿scenario,n,human,mouse,human_studies,mouse_studies,peptides
+main,4353,1646,2707,7,3,15
+strict,3876,1501,2375,7,3,15
+unseen_peptide,3901,1194,2707,5,3,13
+mhci_drop_largest,1968,1646,322,7,2,13
+post_may2024,3064,605,2459,4,2,8
+strict_novel,3463,1088,2375,5,3,13
+strict_mhci,1775,1501,274,7,2,13
+strict_fit,3876,1501,2375,7,3,15

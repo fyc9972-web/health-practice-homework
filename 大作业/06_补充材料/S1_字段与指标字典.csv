@@ -1,0 +1,43 @@
+﻿范围,字段或选项,中文解释,核对要点
+开发原表,cdr3_TRA / cdr3_TRB,同一受体的 CDR3α 与 CDR3β 氨基酸序列,有序成对去重。同名两列也用于外部清洗表。
+开发原表,TRAV / TRAJ / TRBV / TRBJ,两条链的 V 和 J 基因注释,保留以追溯，未作为特征或去重键。
+开发原表,epitope,抗原肽氨基酸序列,按完整字符串划组，相似肽仍可能进入不同组。
+开发原表,MHC / MHC_class,呈递分子及类别,MHCI、MHCII 是类别。两物种同类别不等于同一分子。
+两套数据,species / y,来源物种与二分类真值,HomoSapiens 为 1，MusMusculus 为 0，未作为模型输入。
+内部预测,row,清洗前数据行号,不含表头，第一条为 1。相同配对保留指定范围内首次出现的行号。
+内部预测,group,抗原肽编号,按原表所有不同肽的字典序从 0 编号，编号本身不进入模型。
+内部预测,scenario / fold,划分场景与测试折,1 到 5 为单折，汇总表 0 代表五折合并。不同场景不可相加。
+内部场景,grouped / random,整组留肽 / 按物种随机分层,"两者都用 14,064 对，前者是主要分析。"
+内部场景,MHCI / drop,仅保留 MHC-I / 去除小鼠最大肽组,均重新按肽分折并拟合。两者都与主分析共享样本。
+特征表,scope / feature,统计范围与特征,all 对应主分析。lenA、lenB 是长度，A_A 指 α 链丙氨酸，B_D 指 β 链天冬氨酸。
+特征表,human / mouse / diff,人源均值、小鼠均值、前者减后者,S3a 已换算单位，长度为残基数，组成为百分数，比例之差为百分点。
+特征表,low / high / equal_group,重抽样下限、上限、按肽等权的差,原表以比例记录组成。先按物种抽肽，保留被抽到组的全部配对。
+特征表,p / q,按肽均值比较的 P 值及 BH 校正值,每个范围校正 40 次组成比较。长度列留空，空白不等于零。
+交集表,shared_peptides / shared_pairs,训练与测试共同出现的肽种数、完整配对数,分组五折两列都应为零，随机分层只保证后者为零。
+交集表,seen_alpha / seen_beta / neither_seen,同类单链曾出现、两条链均未出现的测试配对数,前两列可能重复计同一对，有交集，三列不能直接相加。
+外部数据,pair_id / source_row,外部配对编号 / VDJdb 完整表原始数据行号,以 pair_id 连接外部预测和 external_pairs.csv。source_row 从 1 起。
+外部数据,pmid / author / date,论文标识、第一作者、首次发表日期,按 PMID 识别研究，外部重抽样以整篇研究为单位。
+外部数据,mhc / score / geo_check,MHC 类别、VDJdb 证据评分、原始细胞核查标志,score 不是模型概率。仅特定研究需额外核查，其他研究记为 not_applicable。
+外部数据,new_both_all / new_both_fit,两条链分别未在全部原表或拟合集同类链中出现,1 为符合。原表包括其后被排除的多肽归属记录。
+外部数据,new_peptide_all / new_peptide_fit,抗原肽未在原表或拟合集出现,1 为符合。新肽仍可能与训练肽相似。
+外部数据,new_since_2024_05,是否首次发表于 2024 年 5 月之后,1 表示 2024-06-01 起。
+外部场景,main / strict / unseen_peptide,全部外部 / 两链均新 / 抗原肽新,均相对开发原表，三者有包含关系。
+外部场景,strict_novel / mhci_drop_largest,双链及肽都新 / 仅 MHC-I,后者与去最大研究得到同一批配对，只计一次。
+外部场景,strict_mhci / strict_fit / post_may2024,双链均新且为 MHC-I / 相对拟合集双链均新 / 2024 年 6 月起发表,详细分母见 S8d。strict_fit 与 strict 本次选中同一批记录。
+通用,classifier / features / model,分类算法、特征表示、两者组合,lr 为逻辑回归，rf 为随机森林。模型名采用算法_特征。
+通用,length / aac42 / esm640 / joint682,长度、长度加组成、两链语言模型向量、两类特征拼接,2、42、640、682 维。缩写 AAC 表示氨基酸组成。
+预测表,lr_length / lr_aac42 / lr_esm640 / lr_joint682,四种逻辑回归预测为人源的概率,大于或等于 0.5 判为人源。内部每行由对应折之外的数据训练得到。
+预测表,rf_length / rf_aac42 / rf_esm640 / rf_joint682,四种随机森林预测为人源的概率,阈值同上。外部用全部开发样本重训后固定模型。
+评价表,n / human / mouse,总配对数、人源数、小鼠数,汇总指标按模型和场景区分。勿将不同模型的 n 相加。
+评价表,tp / fn / tn / fp,人判人、人判鼠、鼠判鼠、鼠判人,人源为阳性，四者之和应等于 n。
+评价表,hrec / mrec,人源召回率 / 小鼠召回率,tp/(tp+fn) 和 tn/(tn+fp)。
+评价表,ba / acc,平衡准确率 / 普通准确率,ba 为两类召回率的平均，acc 为 (tp+tn)/n。S6、S8 原始指标乘 100 后为百分数。
+评价表,auc,ROC 曲线下面积,用连续分数排序，同分计一半，不能从单个混淆矩阵还原。
+评价表,equal_ba / equal_study_ba,按肽等权 / 按研究等权的 BA,先在每个物种内部平均组正确率，再平均两个物种。
+评价表,ba_low / ba_high,BA 或差值的重抽样范围,视所在表而定。中间 95% 范围未涵盖重训变异。
+评价表,internal_ba / change_vs_internal,内部分组 BA / 外部减内部,内部与外部模型采用的训练量不同。
+比较表,first / second / ba_delta / auc_delta,前一个模型减后一个模型,先相减再四舍五入，ba_delta 乘 100 为百分点。
+比较表,equal_ba_delta / equal_low / equal_high / study_equal_delta,等权差值及相应范围,内部按肽、外部按研究。hrec_delta 与 mrec_delta 分别为两种召回率差值。
+比较表,low / high,外部 BA 差值区间,分物种按研究整组抽取，共用模型间的抽样权重。
+误判表,corrected / lost / both_right / both_wrong,改对、改错、均对、均错的配对数,同一种算法内与 42 维表示逐条比较。基线与自己比较时改对和改错均为零。
+研究表,omitted_pmid / correct / recall,剔除的研究、判对数、该组正确率,每篇入选研究只含一种物种，单篇不计算两类 BA。
